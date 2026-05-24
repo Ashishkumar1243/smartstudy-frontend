@@ -1,13 +1,122 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f0f1a;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 16px;
+  resize: vertical;
+  min-height: 150px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 12px 30px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #574fd6;
+}
+
+button:disabled {
+  background: #444;
+  cursor: not-allowed;
+}
+
+.card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.loading {
+  color: #6c63ff;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.card h1, .card h2, .card h3 {
+  color: #6c63ff;
+  margin: 15px 0 8px 0;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #ddd;
+}
+
+.card strong {
+  color: #ffffff;
+}
+
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+.card th {
+  background: #2a2a4a;
+  padding: 10px;
+  text-align: left;
+  color: #6c63ff;
+  border: 1px solid #333;
+}
+
+.card td {
+  padding: 10px;
+  border: 1px solid #333;
+  color: #ddd;
+}
+
+.card ul, .card ol {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.card li {
+  margin-bottom: 5px;
+  color: #ddd;
+}
+
+.card code {
+  background: #0f0f2a;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #6c63ff;
+  font-size: 14px;
 }
